@@ -1,5 +1,11 @@
 [
  {
+  "bot": "ops",
+  "at": "2026-11-29T08:21:37Z",
+  "status": "ok",
+  "summary": "Records for 2026-W48: 0 gaps"
+ },
+ {
   "bot": "tracker",
   "at": "2026-11-29T08:01:36Z",
   "status": "ok",
