@@ -1,6 +1,12 @@
 [
  {
   "bot": "tracker",
+  "at": "2026-12-02T11:03:17Z",
+  "status": "ok",
+  "summary": "Nothing to track"
+ },
+ {
+  "bot": "tracker",
   "at": "2026-12-02T08:05:43Z",
   "status": "ok",
   "summary": "Nothing to track"
@@ -496,12 +502,6 @@
   "at": "2026-11-27T04:14:03Z",
   "status": "ok",
   "summary": "48 events in feed (2 high impact); partial: ff_calendar_nextweek.json: HTTPError"
- },
- {
-  "bot": "tracker",
-  "at": "2026-11-27T03:46:00Z",
-  "status": "ok",
-  "summary": "Nothing to track"
  },
  {
   "bot": "journal",
