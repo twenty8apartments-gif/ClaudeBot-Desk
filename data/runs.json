@@ -1,5 +1,17 @@
 [
  {
+  "bot": "chief",
+  "at": "2026-12-03T05:19:01Z",
+  "status": "ok",
+  "summary": "No high-impact releases; 2 medium-impact on the calendar"
+ },
+ {
+  "bot": "research",
+  "at": "2026-12-03T05:19:01Z",
+  "status": "ok",
+  "summary": "54 events in feed (3 high impact); partial: ff_calendar_nextweek.json: HTTPError"
+ },
+ {
   "bot": "tracker",
   "at": "2026-12-03T03:21:51Z",
   "status": "ok",
