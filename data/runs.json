@@ -1,5 +1,11 @@
 [
  {
+  "bot": "journal",
+  "at": "2026-12-03T21:30:21Z",
+  "status": "ok",
+  "summary": "No trades logged"
+ },
+ {
   "bot": "tracker",
   "at": "2026-12-03T19:33:21Z",
   "status": "ok",
