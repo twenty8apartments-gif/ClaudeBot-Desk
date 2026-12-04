@@ -1,5 +1,17 @@
 [
  {
+  "bot": "chief",
+  "at": "2026-12-04T04:25:41Z",
+  "status": "ok",
+  "summary": "3 high-impact events: USD Average Hourly Earnings m/m at 17:30, USD Non-Farm Employment Change at 17:30, USD Unemployment Rate at 17:30"
+ },
+ {
+  "bot": "research",
+  "at": "2026-12-04T04:25:41Z",
+  "status": "ok",
+  "summary": "53 events in feed (3 high impact); partial: ff_calendar_nextweek.json: HTTPError"
+ },
+ {
   "bot": "tracker",
   "at": "2026-12-04T03:30:16Z",
   "status": "ok",

@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-04",
+  "headline": "3 high-impact events: USD Average Hourly Earnings m/m at 17:30, USD Non-Farm Employment Change at 17:30, USD Unemployment Rate at 17:30",
+  "summary": "High-impact times (your time zone): 17:30 USD Average Hourly Earnings m/m; 17:30 USD Non-Farm Employment Change; 17:30 USD Unemployment Rate. These touch EUR/USD, Gold (XAUUSD), Nasdaq 100 (NQ), S&P 500 (ES), US 10Y yield. Medium impact: 19:00 USD Prelim UoM Consumer Sentiment; 19:00 USD Prelim UoM Inflation Expectations.",
+  "openRisk": "No open trades.",
+  "reminders": [
+   "Max risk per trade: 1%. Daily stop: 3R.",
+   "No-trade window 17:15–17:45 around USD Average Hourly Earnings m/m.",
+   "No-trade window 17:15–17:45 around USD Non-Farm Employment Change.",
+   "No-trade window 17:15–17:45 around USD Unemployment Rate."
+  ],
+  "checklist": [
+   "No new trade in the 15 minutes before or after a high-impact release",
+   "Stop is set before entry and never widened",
+   "Risk per trade at or below the max risk setting",
+   "Stop for the day after hitting the daily stop in R",
+   "Every trade has a written reason before entry"
+  ],
+  "unverified": [],
+  "createdAt": "2026-12-04T04:25:41Z",
+  "bot": "chief"
+ },
+ {
   "date": "2026-12-03",
   "headline": "No high-impact releases; 2 medium-impact on the calendar",
   "summary": "Medium impact: 13:00 EUR ECB President Lagarde Speaks; 19:00 USD ISM Services PMI.",
@@ -249,26 +271,6 @@
   ],
   "unverified": [],
   "createdAt": "2026-11-17T03:59:27Z",
-  "bot": "chief"
- },
- {
-  "date": "2026-11-16",
-  "headline": "1 high-impact event: USD Fed Chairman Warsh Speaks at 21:00",
-  "summary": "High-impact times (your time zone): 21:00 USD Fed Chairman Warsh Speaks. These touch EUR/USD, Gold (XAUUSD), Nasdaq 100 (NQ), S&P 500 (ES), US 10Y yield.",
-  "openRisk": "No open trades.",
-  "reminders": [
-   "Max risk per trade: 1%. Daily stop: 3R.",
-   "No-trade window 20:45–21:15 around USD Fed Chairman Warsh Speaks."
-  ],
-  "checklist": [
-   "No new trade in the 15 minutes before or after a high-impact release",
-   "Stop is set before entry and never widened",
-   "Risk per trade at or below the max risk setting",
-   "Stop for the day after hitting the daily stop in R",
-   "Every trade has a written reason before entry"
-  ],
-  "unverified": [],
-  "createdAt": "2026-11-16T04:20:48Z",
   "bot": "chief"
  }
 ]
