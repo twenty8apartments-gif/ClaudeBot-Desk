@@ -1,6 +1,12 @@
 [
  {
   "bot": "tracker",
+  "at": "2026-12-06T01:59:58Z",
+  "status": "ok",
+  "summary": "Nothing to track"
+ },
+ {
+  "bot": "tracker",
   "at": "2026-12-05T00:49:44Z",
   "status": "ok",
   "summary": "Nothing to track"
@@ -516,12 +522,6 @@
   "summary": "Nothing to track"
  },
  {
-  "bot": "tracker",
-  "at": "2026-11-29T18:30:39Z",
-  "status": "ok",
-  "summary": "Nothing to track"
- },
- {
   "bot": "ops",
   "at": "2026-11-29T08:21:37Z",
   "status": "ok",
@@ -830,24 +830,6 @@
  {
   "bot": "research",
   "at": "2026-11-06T03:57:53Z",
-  "status": "ok",
-  "summary": "61 events in feed (4 high impact); partial: ff_calendar_nextweek.json: HTTPError"
- },
- {
-  "bot": "journal",
-  "at": "2026-11-05T20:21:17Z",
-  "status": "ok",
-  "summary": "No trades logged"
- },
- {
-  "bot": "chief",
-  "at": "2026-11-05T06:21:39Z",
-  "status": "ok",
-  "summary": "No high-impact releases; 2 medium-impact on the calendar"
- },
- {
-  "bot": "research",
-  "at": "2026-11-05T06:21:39Z",
   "status": "ok",
   "summary": "61 events in feed (4 high impact); partial: ff_calendar_nextweek.json: HTTPError"
  }
