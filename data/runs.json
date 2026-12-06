@@ -1,5 +1,11 @@
 [
  {
+  "bot": "ops",
+  "at": "2026-12-06T08:20:45Z",
+  "status": "ok",
+  "summary": "Records for 2026-W49: 0 gaps"
+ },
+ {
   "bot": "tracker",
   "at": "2026-12-06T01:59:58Z",
   "status": "ok",
@@ -820,17 +826,5 @@
   "at": "2026-11-06T20:19:42Z",
   "status": "ok",
   "summary": "No trades logged"
- },
- {
-  "bot": "chief",
-  "at": "2026-11-06T03:57:53Z",
-  "status": "ok",
-  "summary": "3 high-impact events: USD Average Hourly Earnings m/m at 17:30, USD Non-Farm Employment Change at 17:30, USD Unemployment Rate at 17:30"
- },
- {
-  "bot": "research",
-  "at": "2026-11-06T03:57:53Z",
-  "status": "ok",
-  "summary": "61 events in feed (4 high impact); partial: ff_calendar_nextweek.json: HTTPError"
  }
 ]
