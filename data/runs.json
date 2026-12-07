@@ -1,5 +1,17 @@
 [
  {
+  "bot": "chief",
+  "at": "2026-12-07T04:24:34Z",
+  "status": "ok",
+  "summary": "1 high-impact event: EUR ECB President-Designate Hernandez de Cos Speaks at 17:30"
+ },
+ {
+  "bot": "research",
+  "at": "2026-12-07T04:24:34Z",
+  "status": "ok",
+  "summary": "46 events in feed (9 high impact); partial: ff_calendar_nextweek.json: HTTPError"
+ },
+ {
   "bot": "tracker",
   "at": "2026-12-07T01:31:57Z",
   "status": "ok",
