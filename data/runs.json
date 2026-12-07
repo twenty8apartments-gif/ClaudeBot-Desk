@@ -1,6 +1,12 @@
 [
  {
   "bot": "tracker",
+  "at": "2026-12-07T01:31:57Z",
+  "status": "ok",
+  "summary": "Nothing to track"
+ },
+ {
+  "bot": "tracker",
   "at": "2026-12-06T19:33:40Z",
   "status": "ok",
   "summary": "Nothing to track"
@@ -522,12 +528,6 @@
   "summary": "Nothing to track"
  },
  {
-  "bot": "tracker",
-  "at": "2026-11-29T21:33:51Z",
-  "status": "ok",
-  "summary": "Nothing to track"
- },
- {
   "bot": "ops",
   "at": "2026-11-29T08:21:37Z",
   "status": "ok",
@@ -820,11 +820,5 @@
   "at": "2026-11-08T08:09:57Z",
   "status": "ok",
   "summary": "Records for 2026-W45: 0 gaps"
- },
- {
-  "bot": "journal",
-  "at": "2026-11-06T20:19:42Z",
-  "status": "ok",
-  "summary": "No trades logged"
  }
 ]
