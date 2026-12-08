@@ -1,5 +1,17 @@
 [
  {
+  "bot": "chief",
+  "at": "2026-12-08T14:19:20Z",
+  "status": "ok",
+  "summary": "Quiet calendar: no high- or medium-impact releases for your watchlist"
+ },
+ {
+  "bot": "research",
+  "at": "2026-12-08T14:19:20Z",
+  "status": "ok",
+  "summary": "45 events in feed (9 high impact); partial: ff_calendar_nextweek.json: HTTPError"
+ },
+ {
   "bot": "tracker",
   "at": "2026-12-08T11:24:41Z",
   "status": "ok",
