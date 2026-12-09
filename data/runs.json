@@ -1,5 +1,11 @@
 [
  {
+  "bot": "journal",
+  "at": "2026-12-09T04:16:55Z",
+  "status": "ok",
+  "summary": "No trades logged"
+ },
+ {
   "bot": "tracker",
   "at": "2026-12-08T22:41:15Z",
   "status": "ok",
@@ -832,17 +838,5 @@
   "at": "2026-11-09T20:25:47Z",
   "status": "ok",
   "summary": "No trades logged"
- },
- {
-  "bot": "chief",
-  "at": "2026-11-09T04:00:22Z",
-  "status": "ok",
-  "summary": "Quiet calendar: no high- or medium-impact releases for your watchlist"
- },
- {
-  "bot": "research",
-  "at": "2026-11-09T04:00:22Z",
-  "status": "ok",
-  "summary": "55 events in feed (4 high impact); partial: ff_calendar_nextweek.json: HTTPError"
  }
 ]
