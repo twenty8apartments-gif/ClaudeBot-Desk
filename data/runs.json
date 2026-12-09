@@ -1,5 +1,17 @@
 [
  {
+  "bot": "chief",
+  "at": "2026-12-09T16:34:09Z",
+  "status": "ok",
+  "summary": "4 high-impact events: USD Federal Funds Rate at 23:00, USD FOMC Economic Projections at 23:00, USD FOMC Statement at 23:00…"
+ },
+ {
+  "bot": "research",
+  "at": "2026-12-09T16:34:09Z",
+  "status": "ok",
+  "summary": "46 events in feed (9 high impact); partial: ff_calendar_nextweek.json: HTTPError"
+ },
+ {
   "bot": "tracker",
   "at": "2026-12-09T07:15:23Z",
   "status": "ok",
