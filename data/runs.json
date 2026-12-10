@@ -1,5 +1,17 @@
 [
  {
+  "bot": "chief",
+  "at": "2026-12-10T18:02:38Z",
+  "status": "ok",
+  "summary": "4 high-impact events: USD Core CPI m/m at 17:30, USD Core CPI y/y at 17:30, USD CPI m/m at 17:30…"
+ },
+ {
+  "bot": "research",
+  "at": "2026-12-10T18:02:38Z",
+  "status": "ok",
+  "summary": "46 events in feed (9 high impact); partial: ff_calendar_nextweek.json: HTTPError"
+ },
+ {
   "bot": "tracker",
   "at": "2026-12-10T10:54:43Z",
   "status": "ok",
