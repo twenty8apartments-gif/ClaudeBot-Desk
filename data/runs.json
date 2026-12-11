@@ -1,5 +1,11 @@
 [
  {
+  "bot": "tracker",
+  "at": "2026-12-11T21:32:26Z",
+  "status": "ok",
+  "summary": "Nothing to track"
+ },
+ {
   "bot": "chief",
   "at": "2026-12-11T19:26:58Z",
   "status": "ok",
@@ -594,12 +600,6 @@
   "summary": "Nothing to track"
  },
  {
-  "bot": "tracker",
-  "at": "2026-11-30T10:57:41Z",
-  "status": "ok",
-  "summary": "Nothing to track"
- },
- {
   "bot": "chief",
   "at": "2026-11-30T04:26:04Z",
   "status": "ok",
@@ -844,11 +844,5 @@
   "at": "2026-11-12T03:59:47Z",
   "status": "ok",
   "summary": "58 events in feed (4 high impact); partial: ff_calendar_nextweek.json: HTTPError"
- },
- {
-  "bot": "journal",
-  "at": "2026-11-11T20:57:40Z",
-  "status": "ok",
-  "summary": "No trades logged"
  }
 ]
