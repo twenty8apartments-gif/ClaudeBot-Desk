@@ -1,5 +1,11 @@
 [
  {
+  "bot": "ops",
+  "at": "2026-12-13T22:50:10Z",
+  "status": "ok",
+  "summary": "Records for 2026-W50: 0 gaps"
+ },
+ {
   "bot": "tracker",
   "at": "2026-12-13T13:57:40Z",
   "status": "ok",
@@ -814,11 +820,5 @@
   "at": "2026-11-15T08:16:08Z",
   "status": "ok",
   "summary": "Records for 2026-W46: 0 gaps"
- },
- {
-  "bot": "journal",
-  "at": "2026-11-13T20:26:44Z",
-  "status": "ok",
-  "summary": "No trades logged"
  }
 ]
