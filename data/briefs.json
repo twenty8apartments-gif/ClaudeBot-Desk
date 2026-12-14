@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-14",
+  "headline": "Quiet calendar: no high- or medium-impact releases for your watchlist",
+  "summary": "Nothing scheduled that touches your watchlist.",
+  "openRisk": "No open trades.",
+  "reminders": [
+   "Max risk per trade: 1%. Daily stop: 3R."
+  ],
+  "checklist": [
+   "No new trade in the 15 minutes before or after a high-impact release",
+   "Stop is set before entry and never widened",
+   "Risk per trade at or below the max risk setting",
+   "Stop for the day after hitting the daily stop in R",
+   "Every trade has a written reason before entry"
+  ],
+  "unverified": [],
+  "createdAt": "2026-12-14T19:04:23Z",
+  "bot": "chief"
+ },
+ {
   "date": "2026-12-11",
   "headline": "No high-impact releases; 1 medium-impact on the calendar",
   "summary": "Medium impact: 23:00 USD FOMC Member Waller Speaks.",
@@ -258,25 +277,6 @@
   ],
   "unverified": [],
   "createdAt": "2026-11-25T04:14:43Z",
-  "bot": "chief"
- },
- {
-  "date": "2026-11-24",
-  "headline": "No high-impact releases; 1 medium-impact on the calendar",
-  "summary": "Medium impact: 19:00 USD CB Consumer Confidence.",
-  "openRisk": "No open trades.",
-  "reminders": [
-   "Max risk per trade: 1%. Daily stop: 3R."
-  ],
-  "checklist": [
-   "No new trade in the 15 minutes before or after a high-impact release",
-   "Stop is set before entry and never widened",
-   "Risk per trade at or below the max risk setting",
-   "Stop for the day after hitting the daily stop in R",
-   "Every trade has a written reason before entry"
-  ],
-  "unverified": [],
-  "createdAt": "2026-11-24T04:06:44Z",
   "bot": "chief"
  }
 ]
