@@ -1,5 +1,11 @@
 [
  {
+  "bot": "journal",
+  "at": "2026-12-15T14:47:22Z",
+  "status": "ok",
+  "summary": "No trades logged"
+ },
+ {
   "bot": "tracker",
   "at": "2026-12-14T23:40:14Z",
   "status": "ok",
@@ -826,11 +832,5 @@
   "at": "2026-11-16T04:20:48Z",
   "status": "ok",
   "summary": "58 events in feed (4 high impact); partial: ff_calendar_nextweek.json: HTTPError"
- },
- {
-  "bot": "ops",
-  "at": "2026-11-15T08:16:08Z",
-  "status": "ok",
-  "summary": "Records for 2026-W46: 0 gaps"
  }
 ]
