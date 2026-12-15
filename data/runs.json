@@ -1,5 +1,17 @@
 [
  {
+  "bot": "chief",
+  "at": "2026-12-15T22:58:52Z",
+  "status": "ok",
+  "summary": "2 high-impact events: USD Core Retail Sales m/m at 17:30, USD Retail Sales m/m at 17:30"
+ },
+ {
+  "bot": "research",
+  "at": "2026-12-15T22:58:52Z",
+  "status": "ok",
+  "summary": "55 events in feed (7 high impact); partial: ff_calendar_nextweek.json: HTTPError"
+ },
+ {
   "bot": "tracker",
   "at": "2026-12-15T17:13:07Z",
   "status": "ok",
