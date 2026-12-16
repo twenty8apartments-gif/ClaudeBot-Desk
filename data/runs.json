@@ -1,5 +1,11 @@
 [
  {
+  "bot": "tracker",
+  "at": "2026-12-16T08:11:40Z",
+  "status": "ok",
+  "summary": "Nothing to track"
+ },
+ {
   "bot": "chief",
   "at": "2026-12-15T22:58:52Z",
   "status": "ok",
@@ -636,12 +642,6 @@
   "summary": "Nothing to track"
  },
  {
-  "bot": "tracker",
-  "at": "2026-11-30T18:51:59Z",
-  "status": "ok",
-  "summary": "Nothing to track"
- },
- {
   "bot": "chief",
   "at": "2026-11-30T04:26:04Z",
   "status": "ok",
@@ -832,17 +832,5 @@
   "at": "2026-11-16T20:23:49Z",
   "status": "ok",
   "summary": "No trades logged"
- },
- {
-  "bot": "chief",
-  "at": "2026-11-16T04:20:48Z",
-  "status": "ok",
-  "summary": "1 high-impact event: USD Fed Chairman Warsh Speaks at 21:00"
- },
- {
-  "bot": "research",
-  "at": "2026-11-16T04:20:48Z",
-  "status": "ok",
-  "summary": "58 events in feed (4 high impact); partial: ff_calendar_nextweek.json: HTTPError"
  }
 ]
