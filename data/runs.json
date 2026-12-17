@@ -1,6 +1,12 @@
 [
  {
   "bot": "tracker",
+  "at": "2026-12-17T07:51:10Z",
+  "status": "ok",
+  "summary": "Nothing to track"
+ },
+ {
+  "bot": "tracker",
   "at": "2026-12-17T01:10:25Z",
   "status": "ok",
   "summary": "Nothing to track"
@@ -654,12 +660,6 @@
   "summary": "Nothing to track"
  },
  {
-  "bot": "tracker",
-  "at": "2026-11-30T22:54:22Z",
-  "status": "ok",
-  "summary": "Nothing to track"
- },
- {
   "bot": "journal",
   "at": "2026-11-30T20:20:13Z",
   "status": "ok",
@@ -838,17 +838,5 @@
   "at": "2026-11-17T20:25:49Z",
   "status": "ok",
   "summary": "No trades logged"
- },
- {
-  "bot": "chief",
-  "at": "2026-11-17T03:59:27Z",
-  "status": "ok",
-  "summary": "2 high-impact events: USD Core Retail Sales m/m at 17:30, USD Retail Sales m/m at 17:30"
- },
- {
-  "bot": "research",
-  "at": "2026-11-17T03:59:27Z",
-  "status": "ok",
-  "summary": "62 events in feed (4 high impact); partial: ff_calendar_nextweek.json: HTTPError"
  }
 ]
