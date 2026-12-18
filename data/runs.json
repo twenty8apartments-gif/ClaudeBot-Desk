@@ -1,6 +1,12 @@
 [
  {
   "bot": "tracker",
+  "at": "2026-12-18T09:04:52Z",
+  "status": "ok",
+  "summary": "Nothing to track"
+ },
+ {
+  "bot": "tracker",
   "at": "2026-12-18T02:53:11Z",
   "status": "ok",
   "summary": "Nothing to track"
@@ -660,12 +666,6 @@
   "summary": "Nothing to track"
  },
  {
-  "bot": "tracker",
-  "at": "2026-12-01T09:21:19Z",
-  "status": "ok",
-  "summary": "Nothing to track"
- },
- {
   "bot": "chief",
   "at": "2026-12-01T05:11:08Z",
   "status": "ok",
@@ -838,17 +838,5 @@
   "at": "2026-11-18T20:28:30Z",
   "status": "ok",
   "summary": "No trades logged"
- },
- {
-  "bot": "chief",
-  "at": "2026-11-18T04:01:43Z",
-  "status": "ok",
-  "summary": "1 high-impact event: USD FOMC Meeting Minutes at 23:00"
- },
- {
-  "bot": "research",
-  "at": "2026-11-18T04:01:43Z",
-  "status": "ok",
-  "summary": "62 events in feed (4 high impact); partial: ff_calendar_nextweek.json: HTTPError"
  }
 ]
