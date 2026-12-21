@@ -1,6 +1,12 @@
 [
  {
   "bot": "tracker",
+  "at": "2026-12-21T06:32:53Z",
+  "status": "ok",
+  "summary": "Nothing to track"
+ },
+ {
+  "bot": "tracker",
   "at": "2026-12-20T23:59:21Z",
   "status": "ok",
   "summary": "Nothing to track"
@@ -662,12 +668,6 @@
  {
   "bot": "tracker",
   "at": "2026-12-02T08:05:43Z",
-  "status": "ok",
-  "summary": "Nothing to track"
- },
- {
-  "bot": "tracker",
-  "at": "2026-12-02T05:53:42Z",
   "status": "ok",
   "summary": "Nothing to track"
  },
