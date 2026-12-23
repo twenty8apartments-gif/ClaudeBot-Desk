@@ -1,5 +1,17 @@
 [
  {
+  "bot": "chief",
+  "at": "2026-12-23T09:54:09Z",
+  "status": "ok",
+  "summary": "2 high-impact events: USD Core PCE Price Index m/m at 17:30, USD Final GDP q/q at 17:30"
+ },
+ {
+  "bot": "research",
+  "at": "2026-12-23T09:54:09Z",
+  "status": "ok",
+  "summary": "23 events in feed (2 high impact); partial: ff_calendar_nextweek.json: HTTPError"
+ },
+ {
   "bot": "tracker",
   "at": "2026-12-23T06:41:03Z",
   "status": "ok",
