@@ -1,5 +1,11 @@
 [
  {
+  "bot": "journal",
+  "at": "2026-12-23T23:49:58Z",
+  "status": "ok",
+  "summary": "No trades logged"
+ },
+ {
   "bot": "tracker",
   "at": "2026-12-23T20:16:31Z",
   "status": "ok",
@@ -844,11 +850,5 @@
   "at": "2026-11-24T04:06:44Z",
   "status": "ok",
   "summary": "46 events in feed (2 high impact); partial: ff_calendar_nextweek.json: HTTPError"
- },
- {
-  "bot": "journal",
-  "at": "2026-11-23T20:24:49Z",
-  "status": "ok",
-  "summary": "No trades logged"
  }
 ]
