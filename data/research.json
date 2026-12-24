@@ -1,117 +1,5 @@
 [
  {
-  "id": "2026-12-02-0130-usd-api-weekly-statistical-bulletin",
-  "date": "2026-12-02",
-  "time": "01:30",
-  "title": "USD API Weekly Statistical Bulletin",
-  "instrument": "S&P 500 (ES), Nasdaq 100 (NQ), EUR/USD, Gold (XAUUSD), US 10Y yield",
-  "impact": "low",
-  "source_title": "Forex Factory calendar",
-  "source_url": "https://www.forexfactory.com/calendar",
-  "verified": true,
-  "note": "",
-  "bot": "research",
-  "createdAt": "2026-12-04T04:25:41Z"
- },
- {
-  "id": "2026-12-02-1145-eur-french-gov-budget-balance",
-  "date": "2026-12-02",
-  "time": "11:45",
-  "title": "EUR French Gov Budget Balance",
-  "instrument": "EUR/USD",
-  "impact": "low",
-  "source_title": "Forex Factory calendar",
-  "source_url": "https://www.forexfactory.com/calendar",
-  "verified": true,
-  "note": "previous -159.2B",
-  "bot": "research",
-  "createdAt": "2026-12-04T04:25:41Z"
- },
- {
-  "id": "2026-12-02-1200-eur-spanish-unemployment-change",
-  "date": "2026-12-02",
-  "time": "12:00",
-  "title": "EUR Spanish Unemployment Change",
-  "instrument": "EUR/USD",
-  "impact": "low",
-  "source_title": "Forex Factory calendar",
-  "source_url": "https://www.forexfactory.com/calendar",
-  "verified": true,
-  "note": "Forecast 14.2K, previous 43.1K",
-  "bot": "research",
-  "createdAt": "2026-12-04T04:25:41Z"
- },
- {
-  "id": "2026-12-02-1240-eur-ecb-president-lagarde-speaks",
-  "date": "2026-12-02",
-  "time": "12:40",
-  "title": "EUR ECB President Lagarde Speaks",
-  "instrument": "EUR/USD",
-  "impact": "medium",
-  "source_title": "Forex Factory calendar",
-  "source_url": "https://www.forexfactory.com/calendar",
-  "verified": true,
-  "note": "",
-  "bot": "research",
-  "createdAt": "2026-12-04T04:25:41Z"
- },
- {
-  "id": "2026-12-02-1300-eur-italian-monthly-unemployment-rate",
-  "date": "2026-12-02",
-  "time": "13:00",
-  "title": "EUR Italian Monthly Unemployment Rate",
-  "instrument": "EUR/USD",
-  "impact": "low",
-  "source_title": "Forex Factory calendar",
-  "source_url": "https://www.forexfactory.com/calendar",
-  "verified": true,
-  "note": "Forecast 6.3%, previous 6.3%",
-  "bot": "research",
-  "createdAt": "2026-12-04T04:25:41Z"
- },
- {
-  "id": "2026-12-02-1400-eur-unemployment-rate",
-  "date": "2026-12-02",
-  "time": "14:00",
-  "title": "EUR Unemployment Rate",
-  "instrument": "EUR/USD",
-  "impact": "low",
-  "source_title": "Forex Factory calendar",
-  "source_url": "https://www.forexfactory.com/calendar",
-  "verified": true,
-  "note": "Forecast 6.5%, previous 6.5%",
-  "bot": "research",
-  "createdAt": "2026-12-04T04:25:41Z"
- },
- {
-  "id": "2026-12-02-1715-usd-adp-non-farm-employment-change",
-  "date": "2026-12-02",
-  "time": "17:15",
-  "title": "USD ADP Non-Farm Employment Change",
-  "instrument": "S&P 500 (ES), Nasdaq 100 (NQ), EUR/USD, Gold (XAUUSD), US 10Y yield",
-  "impact": "low",
-  "source_title": "Forex Factory calendar",
-  "source_url": "https://www.forexfactory.com/calendar",
-  "verified": true,
-  "note": "Forecast 80K, previous 86K",
-  "bot": "research",
-  "createdAt": "2026-12-04T04:25:41Z"
- },
- {
-  "id": "2026-12-02-1930-usd-crude-oil-inventories",
-  "date": "2026-12-02",
-  "time": "19:30",
-  "title": "USD Crude Oil Inventories",
-  "instrument": "S&P 500 (ES), Nasdaq 100 (NQ), EUR/USD, Gold (XAUUSD), US 10Y yield",
-  "impact": "low",
-  "source_title": "Forex Factory calendar",
-  "source_url": "https://www.forexfactory.com/calendar",
-  "verified": true,
-  "note": "Forecast 1.0M, previous 1.1M",
-  "bot": "research",
-  "createdAt": "2026-12-04T04:25:41Z"
- },
- {
   "id": "2026-12-03-1215-eur-spanish-services-pmi",
   "date": "2026-12-03",
   "time": "12:15",
@@ -1915,7 +1803,7 @@
   "verified": true,
   "note": "",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-21-1900-eur-consumer-confidence",
@@ -1929,7 +1817,7 @@
   "verified": true,
   "note": "Forecast -17, previous -17",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-22-1715-usd-adp-weekly-employment-change",
@@ -1943,7 +1831,7 @@
   "verified": true,
   "note": "previous 1.3K",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-22-1900-usd-cb-consumer-confidence",
@@ -1957,7 +1845,7 @@
   "verified": true,
   "note": "Forecast 101.6, previous 103.3",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-22-1900-usd-richmond-manufacturing-index",
@@ -1971,7 +1859,7 @@
   "verified": true,
   "note": "Forecast 4, previous 3",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-23-0130-usd-api-weekly-statistical-bulletin",
@@ -1985,7 +1873,7 @@
   "verified": true,
   "note": "",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-23-1100-eur-german-import-prices-m-m",
@@ -1999,7 +1887,7 @@
   "verified": true,
   "note": "Forecast -0.4%, previous 1.8%",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-23-1730-usd-core-pce-price-index-m-m",
@@ -2013,7 +1901,7 @@
   "verified": true,
   "note": "Forecast 0.2%, previous 0.3%",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-23-1730-usd-final-gdp-q-q",
@@ -2027,7 +1915,7 @@
   "verified": true,
   "note": "Forecast 4.3%, previous 4.3%",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-23-1730-usd-final-gdp-price-index-q-q",
@@ -2041,7 +1929,7 @@
   "verified": true,
   "note": "Forecast 1.9%, previous 1.9%",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-23-1730-usd-core-durable-goods-orders-m-m",
@@ -2055,7 +1943,7 @@
   "verified": true,
   "note": "Forecast 0.4%, previous 0.5%",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-23-1730-usd-durable-goods-orders-m-m",
@@ -2069,7 +1957,7 @@
   "verified": true,
   "note": "Forecast -0.7%, previous 0.2%",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-23-1730-usd-personal-income-m-m",
@@ -2083,7 +1971,7 @@
   "verified": true,
   "note": "Forecast 0.3%, previous 0.7%",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-23-1730-usd-personal-spending-m-m",
@@ -2097,7 +1985,21 @@
   "verified": true,
   "note": "Forecast 0.3%, previous 0.3%",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
+ },
+ {
+  "id": "2026-12-23-1730-usd-unemployment-claims",
+  "date": "2026-12-23",
+  "time": "17:30",
+  "title": "USD Unemployment Claims",
+  "instrument": "S&P 500 (ES), Nasdaq 100 (NQ), EUR/USD, Gold (XAUUSD), US 10Y yield",
+  "impact": "low",
+  "source_title": "Forex Factory calendar",
+  "source_url": "https://www.forexfactory.com/calendar",
+  "verified": true,
+  "note": "Forecast 190K, previous 181K",
+  "bot": "research",
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-23-1900-usd-new-home-sales",
@@ -2111,7 +2013,7 @@
   "verified": true,
   "note": "Forecast 655K, previous 701K",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-23-1930-usd-crude-oil-inventories",
@@ -2125,7 +2027,7 @@
   "verified": true,
   "note": "Forecast -0.9M, previous -2.1M",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-23-2100-usd-natural-gas-storage",
@@ -2139,7 +2041,7 @@
   "verified": true,
   "note": "Forecast -100B, previous -55B",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-24-1102-eur-german-bank-holiday",
@@ -2153,7 +2055,7 @@
   "verified": true,
   "note": "",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-24-1730-usd-unemployment-claims",
@@ -2181,7 +2083,7 @@
   "verified": true,
   "note": "",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-25-1102-eur-german-bank-holiday",
@@ -2195,7 +2097,7 @@
   "verified": true,
   "note": "",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-25-1103-eur-italian-bank-holiday",
@@ -2209,7 +2111,7 @@
   "verified": true,
   "note": "",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  },
  {
   "id": "2026-12-25-1700-usd-bank-holiday",
@@ -2223,6 +2125,6 @@
   "verified": true,
   "note": "",
   "bot": "research",
-  "createdAt": "2026-12-23T09:54:09Z"
+  "createdAt": "2026-12-24T10:15:30Z"
  }
 ]
