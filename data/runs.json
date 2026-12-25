@@ -1,6 +1,12 @@
 [
  {
   "bot": "tracker",
+  "at": "2026-12-25T09:37:29Z",
+  "status": "ok",
+  "summary": "Nothing to track"
+ },
+ {
+  "bot": "tracker",
   "at": "2026-12-25T01:57:19Z",
   "status": "ok",
   "summary": "Nothing to track"
@@ -720,12 +726,6 @@
   "summary": "No trades logged"
  },
  {
-  "bot": "tracker",
-  "at": "2026-12-03T19:33:21Z",
-  "status": "ok",
-  "summary": "Nothing to track"
- },
- {
   "bot": "chief",
   "at": "2026-12-03T05:19:01Z",
   "status": "ok",
@@ -838,17 +838,5 @@
   "at": "2026-11-25T20:26:21Z",
   "status": "ok",
   "summary": "No trades logged"
- },
- {
-  "bot": "chief",
-  "at": "2026-11-25T04:14:43Z",
-  "status": "ok",
-  "summary": "2 high-impact events: USD Core PCE Price Index m/m at 17:30, USD Prelim GDP q/q at 17:30"
- },
- {
-  "bot": "research",
-  "at": "2026-11-25T04:14:43Z",
-  "status": "ok",
-  "summary": "47 events in feed (2 high impact); partial: ff_calendar_nextweek.json: HTTPError"
  }
 ]
