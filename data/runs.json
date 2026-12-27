@@ -1,6 +1,12 @@
 [
  {
   "bot": "tracker",
+  "at": "2026-12-27T06:42:04Z",
+  "status": "ok",
+  "summary": "Nothing to track"
+ },
+ {
+  "bot": "tracker",
   "at": "2026-12-26T01:53:20Z",
   "status": "ok",
   "summary": "Nothing to track"
@@ -732,12 +738,6 @@
   "summary": "53 events in feed (3 high impact); partial: ff_calendar_nextweek.json: HTTPError"
  },
  {
-  "bot": "tracker",
-  "at": "2026-12-04T03:30:16Z",
-  "status": "ok",
-  "summary": "Nothing to track"
- },
- {
   "bot": "journal",
   "at": "2026-12-03T21:30:21Z",
   "status": "ok",
@@ -820,35 +820,5 @@
   "at": "2026-11-27T20:27:37Z",
   "status": "ok",
   "summary": "No trades logged"
- },
- {
-  "bot": "chief",
-  "at": "2026-11-27T04:14:03Z",
-  "status": "ok",
-  "summary": "Quiet calendar: no high- or medium-impact releases for your watchlist"
- },
- {
-  "bot": "research",
-  "at": "2026-11-27T04:14:03Z",
-  "status": "ok",
-  "summary": "48 events in feed (2 high impact); partial: ff_calendar_nextweek.json: HTTPError"
- },
- {
-  "bot": "journal",
-  "at": "2026-11-26T20:28:06Z",
-  "status": "ok",
-  "summary": "No trades logged"
- },
- {
-  "bot": "chief",
-  "at": "2026-11-26T04:10:11Z",
-  "status": "ok",
-  "summary": "Quiet calendar: no high- or medium-impact releases for your watchlist"
- },
- {
-  "bot": "research",
-  "at": "2026-11-26T04:10:11Z",
-  "status": "ok",
-  "summary": "48 events in feed (2 high impact); partial: ff_calendar_nextweek.json: HTTPError"
  }
 ]
