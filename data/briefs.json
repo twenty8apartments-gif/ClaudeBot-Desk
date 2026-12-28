@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-28",
+  "headline": "Quiet calendar: no high- or medium-impact releases for your watchlist",
+  "summary": "Nothing scheduled that touches your watchlist.",
+  "openRisk": "No open trades.",
+  "reminders": [
+   "Max risk per trade: 1%. Daily stop: 3R."
+  ],
+  "checklist": [
+   "No new trade in the 15 minutes before or after a high-impact release",
+   "Stop is set before entry and never widened",
+   "Risk per trade at or below the max risk setting",
+   "Stop for the day after hitting the daily stop in R",
+   "Every trade has a written reason before entry"
+  ],
+  "unverified": [],
+  "createdAt": "2026-12-28T11:20:53Z",
+  "bot": "chief"
+ },
+ {
   "date": "2026-12-25",
   "headline": "Quiet calendar: no high- or medium-impact releases for your watchlist",
   "summary": "Holiday or thin liquidity: EUR French Bank Holiday, EUR German Bank Holiday, EUR Italian Bank Holiday, USD Bank Holiday.",
@@ -259,26 +278,6 @@
   ],
   "unverified": [],
   "createdAt": "2026-12-08T14:19:20Z",
-  "bot": "chief"
- },
- {
-  "date": "2026-12-07",
-  "headline": "1 high-impact event: EUR ECB President-Designate Hernandez de Cos Speaks at 17:30",
-  "summary": "High-impact times (your time zone): 17:30 EUR ECB President-Designate Hernandez de Cos Speaks. These touch EUR/USD.",
-  "openRisk": "No open trades.",
-  "reminders": [
-   "Max risk per trade: 1%. Daily stop: 3R.",
-   "No-trade window 17:15–17:45 around EUR ECB President-Designate Hernandez de Cos Speaks."
-  ],
-  "checklist": [
-   "No new trade in the 15 minutes before or after a high-impact release",
-   "Stop is set before entry and never widened",
-   "Risk per trade at or below the max risk setting",
-   "Stop for the day after hitting the daily stop in R",
-   "Every trade has a written reason before entry"
-  ],
-  "unverified": [],
-  "createdAt": "2026-12-07T04:24:34Z",
   "bot": "chief"
  }
 ]
