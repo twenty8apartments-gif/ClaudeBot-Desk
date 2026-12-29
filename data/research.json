@@ -1,75 +1,5 @@
 [
  {
-  "id": "2026-12-07-1100-eur-german-factory-orders-m-m",
-  "date": "2026-12-07",
-  "time": "11:00",
-  "title": "EUR German Factory Orders m/m",
-  "instrument": "EUR/USD",
-  "impact": "low",
-  "source_title": "Forex Factory calendar",
-  "source_url": "https://www.forexfactory.com/calendar",
-  "verified": true,
-  "note": "Forecast 0.9%, previous 4.4%",
-  "bot": "research",
-  "createdAt": "2026-12-11T19:26:58Z"
- },
- {
-  "id": "2026-12-07-1330-eur-sentix-investor-confidence",
-  "date": "2026-12-07",
-  "time": "13:30",
-  "title": "EUR Sentix Investor Confidence",
-  "instrument": "EUR/USD",
-  "impact": "low",
-  "source_title": "Forex Factory calendar",
-  "source_url": "https://www.forexfactory.com/calendar",
-  "verified": true,
-  "note": "Forecast 1.9, previous 2.4",
-  "bot": "research",
-  "createdAt": "2026-12-11T19:26:58Z"
- },
- {
-  "id": "2026-12-07-1400-eur-final-employment-change-q-q",
-  "date": "2026-12-07",
-  "time": "14:00",
-  "title": "EUR Final Employment Change q/q",
-  "instrument": "EUR/USD",
-  "impact": "low",
-  "source_title": "Forex Factory calendar",
-  "source_url": "https://www.forexfactory.com/calendar",
-  "verified": true,
-  "note": "Forecast 0.0%, previous 0.0%",
-  "bot": "research",
-  "createdAt": "2026-12-11T19:26:58Z"
- },
- {
-  "id": "2026-12-07-1400-eur-revised-gdp-q-q",
-  "date": "2026-12-07",
-  "time": "14:00",
-  "title": "EUR Revised GDP q/q",
-  "instrument": "EUR/USD",
-  "impact": "low",
-  "source_title": "Forex Factory calendar",
-  "source_url": "https://www.forexfactory.com/calendar",
-  "verified": true,
-  "note": "Forecast 0.4%, previous 0.4%",
-  "bot": "research",
-  "createdAt": "2026-12-11T19:26:58Z"
- },
- {
-  "id": "2026-12-07-1730-eur-ecb-president-designate-hernandez-de-cos",
-  "date": "2026-12-07",
-  "time": "17:30",
-  "title": "EUR ECB President-Designate Hernandez de Cos Speaks",
-  "instrument": "EUR/USD",
-  "impact": "high",
-  "source_title": "Forex Factory calendar",
-  "source_url": "https://www.forexfactory.com/calendar",
-  "verified": true,
-  "note": "",
-  "bot": "research",
-  "createdAt": "2026-12-11T19:26:58Z"
- },
- {
   "id": "2026-12-08-0000-usd-consumer-credit-m-m",
   "date": "2026-12-08",
   "time": "00:00",
@@ -1803,7 +1733,7 @@
   "verified": true,
   "note": "Forecast -145.7B, previous -149.5B",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2026-12-28-1730-usd-prelim-wholesale-inventories-m-m",
@@ -1817,7 +1747,21 @@
   "verified": true,
   "note": "Forecast 0.5%, previous 0.9%",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
+ },
+ {
+  "id": "2026-12-28-1830-usd-president-trump-speaks",
+  "date": "2026-12-28",
+  "time": "18:30",
+  "title": "USD President Trump Speaks",
+  "instrument": "S&P 500 (ES), Nasdaq 100 (NQ), EUR/USD, Gold (XAUUSD), US 10Y yield",
+  "impact": "medium",
+  "source_title": "Forex Factory calendar",
+  "source_url": "https://www.forexfactory.com/calendar",
+  "verified": true,
+  "note": "",
+  "bot": "research",
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2026-12-29-1800-usd-hpi-m-m",
@@ -1831,7 +1775,7 @@
   "verified": true,
   "note": "Forecast 0.1%, previous 0.0%",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2026-12-29-1800-usd-s-p-cs-composite-20-hpi-y-y",
@@ -1845,7 +1789,7 @@
   "verified": true,
   "note": "Forecast 2.4%, previous 2.6%",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2026-12-30-0130-usd-api-weekly-statistical-bulletin",
@@ -1859,7 +1803,7 @@
   "verified": true,
   "note": "",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2026-12-30-1200-eur-spanish-flash-cpi-y-y",
@@ -1873,7 +1817,7 @@
   "verified": true,
   "note": "Forecast 3.7%, previous 4.1%",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2026-12-30-1300-eur-m3-money-supply-y-y",
@@ -1887,7 +1831,7 @@
   "verified": true,
   "note": "Forecast 3.5%, previous 3.6%",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2026-12-30-1300-eur-private-loans-y-y",
@@ -1901,7 +1845,7 @@
   "verified": true,
   "note": "Forecast 3.1%, previous 3.1%",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2026-12-30-1845-usd-chicago-pmi",
@@ -1913,9 +1857,9 @@
   "source_title": "Forex Factory calendar",
   "source_url": "https://www.forexfactory.com/calendar",
   "verified": true,
-  "note": "Forecast 56.1, previous 57.4",
+  "note": "Forecast 56.2, previous 57.4",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2026-12-30-1930-usd-crude-oil-inventories",
@@ -1929,7 +1873,7 @@
   "verified": true,
   "note": "previous 0.8M",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2026-12-30-2300-usd-fomc-meeting-minutes",
@@ -1943,7 +1887,7 @@
   "verified": true,
   "note": "",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2026-12-31-1102-eur-german-bank-holiday",
@@ -1957,7 +1901,7 @@
   "verified": true,
   "note": "",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2026-12-31-1730-usd-unemployment-claims",
@@ -1969,9 +1913,9 @@
   "source_title": "Forex Factory calendar",
   "source_url": "https://www.forexfactory.com/calendar",
   "verified": true,
-  "note": "Forecast 189K, previous 181K",
+  "note": "Forecast 188K, previous 181K",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2026-12-31-1930-usd-natural-gas-storage",
@@ -1985,7 +1929,7 @@
   "verified": true,
   "note": "previous -101B",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2027-01-01-1101-eur-french-bank-holiday",
@@ -1999,7 +1943,7 @@
   "verified": true,
   "note": "",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2027-01-01-1102-eur-german-bank-holiday",
@@ -2013,7 +1957,7 @@
   "verified": true,
   "note": "",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2027-01-01-1103-eur-italian-bank-holiday",
@@ -2027,7 +1971,7 @@
   "verified": true,
   "note": "",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  },
  {
   "id": "2027-01-01-1700-usd-bank-holiday",
@@ -2041,6 +1985,6 @@
   "verified": true,
   "note": "",
   "bot": "research",
-  "createdAt": "2026-12-28T11:20:53Z"
+  "createdAt": "2026-12-29T10:53:44Z"
  }
 ]
