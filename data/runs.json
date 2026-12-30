@@ -1,5 +1,17 @@
 [
  {
+  "bot": "chief",
+  "at": "2026-12-30T10:39:48Z",
+  "status": "ok",
+  "summary": "1 high-impact event: USD FOMC Meeting Minutes at 23:00"
+ },
+ {
+  "bot": "research",
+  "at": "2026-12-30T10:39:48Z",
+  "status": "ok",
+  "summary": "19 events in feed (1 high impact); partial: ff_calendar_nextweek.json: HTTPError"
+ },
+ {
   "bot": "tracker",
   "at": "2026-12-30T10:00:30Z",
   "status": "ok",
