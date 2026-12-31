@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-31",
+  "headline": "Quiet calendar: no high- or medium-impact releases for your watchlist",
+  "summary": "Holiday or thin liquidity: EUR German Bank Holiday.",
+  "openRisk": "No open trades.",
+  "reminders": [
+   "Max risk per trade: 1%. Daily stop: 3R."
+  ],
+  "checklist": [
+   "No new trade in the 15 minutes before or after a high-impact release",
+   "Stop is set before entry and never widened",
+   "Risk per trade at or below the max risk setting",
+   "Stop for the day after hitting the daily stop in R",
+   "Every trade has a written reason before entry"
+  ],
+  "unverified": [],
+  "createdAt": "2026-12-31T10:46:24Z",
+  "bot": "chief"
+ },
+ {
   "date": "2026-12-30",
   "headline": "1 high-impact event: USD FOMC Meeting Minutes at 23:00",
   "summary": "High-impact times (your time zone): 23:00 USD FOMC Meeting Minutes. These touch EUR/USD, Gold (XAUUSD), Nasdaq 100 (NQ), S&P 500 (ES), US 10Y yield.",
@@ -252,29 +271,6 @@
   ],
   "unverified": [],
   "createdAt": "2026-12-11T19:26:58Z",
-  "bot": "chief"
- },
- {
-  "date": "2026-12-10",
-  "headline": "4 high-impact events: USD Core CPI m/m at 17:30, USD Core CPI y/y at 17:30, USD CPI m/m at 17:30…",
-  "summary": "High-impact times (your time zone): 17:30 USD Core CPI m/m; 17:30 USD Core CPI y/y; 17:30 USD CPI m/m; 17:30 USD CPI y/y. These touch EUR/USD, Gold (XAUUSD), Nasdaq 100 (NQ), S&P 500 (ES), US 10Y yield.",
-  "openRisk": "No open trades.",
-  "reminders": [
-   "Max risk per trade: 1%. Daily stop: 3R.",
-   "No-trade window 17:15–17:45 around USD Core CPI m/m.",
-   "No-trade window 17:15–17:45 around USD Core CPI y/y.",
-   "No-trade window 17:15–17:45 around USD CPI m/m.",
-   "No-trade window 17:15–17:45 around USD CPI y/y."
-  ],
-  "checklist": [
-   "No new trade in the 15 minutes before or after a high-impact release",
-   "Stop is set before entry and never widened",
-   "Risk per trade at or below the max risk setting",
-   "Stop for the day after hitting the daily stop in R",
-   "Every trade has a written reason before entry"
-  ],
-  "unverified": [],
-  "createdAt": "2026-12-10T18:02:38Z",
   "bot": "chief"
  }
 ]
