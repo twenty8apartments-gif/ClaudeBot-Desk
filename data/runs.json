@@ -1,6 +1,12 @@
 [
  {
   "bot": "tracker",
+  "at": "2026-12-31T00:12:33Z",
+  "status": "ok",
+  "summary": "Nothing to track"
+ },
+ {
+  "bot": "tracker",
   "at": "2026-12-30T22:53:57Z",
   "status": "ok",
   "summary": "Nothing to track"
@@ -772,12 +778,6 @@
   "at": "2026-12-04T20:24:07Z",
   "status": "ok",
   "summary": "No trades logged"
- },
- {
-  "bot": "tracker",
-  "at": "2026-12-04T20:03:28Z",
-  "status": "ok",
-  "summary": "Nothing to track"
  },
  {
   "bot": "chief",
