@@ -1,6 +1,12 @@
 [
  {
   "bot": "tracker",
+  "at": "2027-01-01T10:22:59Z",
+  "status": "ok",
+  "summary": "Nothing to track"
+ },
+ {
+  "bot": "tracker",
   "at": "2027-01-01T02:16:21Z",
   "status": "ok",
   "summary": "Nothing to track"
@@ -792,12 +798,6 @@
   "summary": "Records for 2026-W49: 0 gaps"
  },
  {
-  "bot": "tracker",
-  "at": "2026-12-06T01:59:58Z",
-  "status": "ok",
-  "summary": "Nothing to track"
- },
- {
   "bot": "journal",
   "at": "2026-12-04T20:24:07Z",
   "status": "ok",
@@ -838,17 +838,5 @@
   "at": "2026-12-02T21:33:46Z",
   "status": "ok",
   "summary": "No trades logged"
- },
- {
-  "bot": "chief",
-  "at": "2026-12-02T05:13:05Z",
-  "status": "ok",
-  "summary": "No high-impact releases; 1 medium-impact on the calendar"
- },
- {
-  "bot": "research",
-  "at": "2026-12-02T05:13:05Z",
-  "status": "ok",
-  "summary": "54 events in feed (3 high impact); partial: ff_calendar_nextweek.json: HTTPError"
  }
 ]
